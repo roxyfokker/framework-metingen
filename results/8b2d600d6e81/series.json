@@ -1,0 +1,3 @@
+{"version":1,"url":"https://techstack-svelte-8nswdlssb-roxy-19f1.vercel.app/","updated":"2026-11-26T12:00:47.210Z","points":[
+{"t":1795694366561,"lh":"13.6.0","performance":100,"accessibility":94,"best-practices":96,"seo":58,"lcp":922,"cls":0.038,"tbt":0,"fcp":922,"si":922,"ttfb":707,"total":230163,"requests":26,"bytes":78,"mainThreadMs":0.1,"unusedJsBytes":0,"unusedCssBytes":0,"mainThreadTotal":394.4,"longTasks":1,"elements":136,"failingCount":2,"failingNodes":2,"axeViolations":4,"axePasses":175,"bench":4070.5,"runs":10,"reqRuns":10,"ms":80643,"spread":0}
+]}
