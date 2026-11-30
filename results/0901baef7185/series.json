@@ -1,3 +1,0 @@
-{"version":1,"url":"https://techstack-11ty-git-11ty-roxy-19f1.vercel.app/","updated":"2026-11-26T11:59:26.557Z","points":[
-{"t":1795694289359,"lh":"13.6.0","performance":100,"accessibility":97,"best-practices":92,"seo":54,"lcp":906,"cls":0.004,"tbt":0,"fcp":906,"si":910,"ttfb":701,"total":185011,"requests":28,"bytes":78,"mainThreadMs":0.2,"unusedJsBytes":0,"unusedCssBytes":0,"mainThreadTotal":297,"longTasks":0,"elements":126,"failingCount":1,"failingNodes":1,"axeViolations":2,"axePasses":162,"bench":4074.5,"runs":10,"reqRuns":10,"ms":77190,"spread":0}
-]}
